@@ -13,6 +13,16 @@ Every variant drives the arm through the same state machine:
 INIT → APPROACH → DESCEND → CLOSE (grasp) → LIFT → THROW → FOLLOW_THROUGH → WAIT_LAND → WAIT_RESET
 ```
 
+## Demos
+
+| Single-arm throw (RX160) | Kinova ballistic throw |
+|---|---|
+| <video src="media/demos/single_arm_throw.webm" controls width="360"></video> | <video src="media/demos/kinova_ballistic_throw.webm" controls width="360"></video> |
+
+| Multi-arm parallel training (run 1) | Multi-arm parallel training (run 2) |
+|---|---|
+| <video src="media/demos/multi_arm_parallel_training_1.webm" controls width="360"></video> | <video src="media/demos/multi_arm_parallel_training_2.webm" controls width="360"></video> |
+
 ## Robots
 
 | Robot | Where | Status |
