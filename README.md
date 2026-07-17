@@ -15,13 +15,17 @@ INIT → APPROACH → DESCEND → CLOSE (grasp) → LIFT → THROW → FOLLOW_TH
 
 ## Demos
 
+Animated previews below autoplay/loop inline on GitHub as you scroll; click a caption for the original full-quality `.webm` recording.
+
 | Single-arm throw (RX160) | Kinova ballistic throw |
 |---|---|
-| <video src="media/demos/single_arm_throw.webm" controls width="360"></video> | <video src="media/demos/kinova_ballistic_throw.webm" controls width="360"></video> |
+| ![Single-arm throw](media/demos/single_arm_throw.gif) | ![Kinova ballistic throw](media/demos/kinova_ballistic_throw.gif) |
+| [full-quality .webm](media/demos/single_arm_throw.webm) | [full-quality .webm](media/demos/kinova_ballistic_throw.webm) |
 
 | Multi-arm parallel training (run 1) | Multi-arm parallel training (run 2) |
 |---|---|
-| <video src="media/demos/multi_arm_parallel_training_1.webm" controls width="360"></video> | <video src="media/demos/multi_arm_parallel_training_2.webm" controls width="360"></video> |
+| ![Multi-arm parallel training run 1](media/demos/multi_arm_parallel_training_1.gif) | ![Multi-arm parallel training run 2](media/demos/multi_arm_parallel_training_2.gif) |
+| [full-quality .webm](media/demos/multi_arm_parallel_training_1.webm) | [full-quality .webm](media/demos/multi_arm_parallel_training_2.webm) |
 
 ## Robots
 
